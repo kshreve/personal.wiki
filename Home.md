@@ -1,1 +1,1 @@
-Welcome to the personal wiki!
+Going to give it a shot to use the github wiki for blogging.
