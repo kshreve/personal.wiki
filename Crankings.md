@@ -3,7 +3,7 @@
 - Converted to a react component to be housed within this react based portfolio.
 
 ## Pieces of the Puzzle
-- ~~Formerly [Angular](https://github.com/kshreve/crankings)
+- Formerly [Angular](https://github.com/kshreve/crankings)
 - React
 - Redux
 - ES6
