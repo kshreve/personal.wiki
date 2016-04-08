@@ -11,7 +11,7 @@
 
 
 ## Future of this Experiment
-- Scrap ESPN or other source for data
+- Scrape ESPN or other source for data
 - Add date selector dropdown
  
 ### Suggestions?
