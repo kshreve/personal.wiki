@@ -1,1 +1,1 @@
-Going to give it a shot to use the github wiki for blogging.
+Checkout the other wiki pages.
