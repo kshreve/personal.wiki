@@ -1,4 +1,4 @@
-# Did it ([DidIt](http://kevinshreve.com/experiment/crankings) / ([DidItRN](https://github.com/Twelve12Productions/didIt))
+# Did it ([DidIt](http://kevinshreve.com/experiment/crankings) / [DidItRN](https://github.com/Twelve12Productions/didIt))
 
 ## Purpose?
 - To take a look at how hard it was to reuse code from the webApp into a react native app
