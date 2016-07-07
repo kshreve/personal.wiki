@@ -9,6 +9,7 @@
 - Redux
 - ES6
 - LocalStorage
+- React Native
 
 ## Future of this Experiment
 - Move from localStorage to new LocalForage that I've included elsewhere in the project to rehydrate the state instead of looking it up each time.
